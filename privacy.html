@@ -17,25 +17,36 @@
 <body>
 
 <h1>Fold &amp; Pop Privacy Policy</h1>
-<p class="meta">Last updated: 18 December 2026. This version covers Fold &amp; Pop 1.1.0 and later.</p>
+<p class="meta">Last updated: 20 December 2026. This version covers Fold &amp; Pop 1.1.0 and later. In-app purchases (section 2) start with version 1.2.0.</p>
 
 <p>This policy explains what information the Fold &amp; Pop mobile game (the "App", Android package <code>com.foldandfizz</code>) collects, how it is used, and who it is shared with. It is provided by Focus Flux Studio ("we", "us"). You can reach us at <a href="mailto:focusfluxstudio@gmail.com">focusfluxstudio@gmail.com</a>.</p>
 
-<p>In short: Fold &amp; Pop is a paid game with no ads, no in-app purchases and no account system. It plays fully offline. We never ask for your name, email address or phone number. When you are online, the App uses Google Firebase to download update notices and settings, and to send us anonymous gameplay statistics and crash reports, which you can turn off in Settings (section 4). If you sign in to Google Play Games, your progress is also saved to your Play Games account (section 5). The App can remind you to play with a notification created on your phone (section 6). Google Play handles your purchase and updates (section 2), and the Unity game engine may send Unity basic technical information (section 3).</p>
+<p>In short: Fold &amp; Pop has no ads and no account system, and it plays fully offline. From version 1.2.0 it offers optional one-time purchases of extra puzzle sheets and a pop sound. When you buy one, the App sends Google Play&#8217;s receipt to our verification service, which keeps only a minimal record so the purchase can be unlocked and restored (section 2). We never ask for your name, email address or phone number. When you are online, the App uses Google Firebase to download update notices and settings, and to send us anonymous gameplay statistics and crash reports, which you can turn off in Settings (section 4). If you sign in to Google Play Games, your progress is also saved to your Play Games account (section 5). The App can remind you to play with a notification created on your phone (section 6). Google Play handles payments and updates (section 2), and the Unity game engine may send Unity basic technical information (section 3).</p>
 
 <h2>1. Information stored on your device</h2>
 <p>The App stores the following on your device so the game can remember where you are:</p>
 <ul>
   <li>Your progress: how many levels you have cleared, the folds of the level you are playing, and when you last reset your progress.</li>
-  <li>Your settings: sound, music, vibration, reduced motion, the daily reminder and Share stats.</li>
+  <li>Your settings: sound, music, vibration, reduced motion, the daily reminder, Share stats and your pop sound.</li>
+  <li>Your Collection: which bonus sheets you have cleared, and the days you have played, which the App uses to decide when to show the launch offer once.</li>
+  <li>After a purchase is verified, which packs you own, with the time of the check. This lets your packs keep working offline for up to 72 hours. It is protected by a key held in Android&#8217;s secure key storage and contains no receipt or purchase token.</li>
 </ul>
 <p>This data is removed when you uninstall the App or clear its storage. On Android, the system's Auto Backup feature may copy it to your own Google account, according to your device's backup settings. We have no access to those backups.</p>
 
-<h2>2. Buying and updating the App</h2>
-<p>Fold &amp; Pop is a paid game. You buy it once from Google Play, and there are no ads, subscriptions or in-app purchases inside the App. Payment is handled entirely by Google Play, under Google's terms and privacy policy. We never see or store your payment card details.</p>
-<p>Google Play keeps a record of your purchase in your Google account so you can install the App again on your devices. Google Play also gives us sales and earnings reports for accounting and tax purposes. These include details such as the order number, date, price, and the country or region where the App was bought. We use them only for accounting, tax and answering your support requests.</p>
-<p>When a new version is available, the App can ask Google Play on your device to download and install it (Google Play's in-app updates). Google Play handles this as it does any update.</p>
-<p>Refunds are handled by Google Play. See <a href="https://support.google.com/googleplay/answer/2479637">Google Play's refund policies</a>.</p>
+<h2>2. Purchases and updates</h2>
+<p>You get Fold &amp; Pop from Google Play. Payment for the App and for anything you buy in it is handled entirely by Google Play, under Google&#8217;s terms and privacy policy. We never see or store your payment card details.</p>
+<p><strong>In-app purchases (version 1.2.0 and later).</strong> The App&#8217;s Shop offers optional one-time packs: Garden, Little Friends and Night Sky (extra puzzle sheets), Soft Pops (a gentler pop sound) and the Complete Launch Pack (all four). There are no subscriptions, consumable items or ads. To unlock what you bought, and to restore it after reinstalling or on another device with the same Google account:</p>
+<ul>
+  <li>The App asks Google Play on your device for your purchases of these packs.</li>
+  <li>For each purchase, the App sends the receipt that Google Play signed to our purchase verification service, which runs on Google Cloud. The receipt contains the product, order number, purchase time and a purchase token, and no name, email address or payment details.</li>
+  <li>The service checks Google Play&#8217;s signature, asks the Google Play Developer API whether the purchase is completed, pending or refunded, and confirms the purchase to Google Play.</li>
+  <li>The service stores only a one-way hash (SHA-256) of the purchase token, the product, whether the purchase is currently active, and when that last changed. It does not store the receipt, the order number or anything that identifies your Google account. It uses this record to unlock each purchase once and to remove access after a refund.</li>
+  <li>The App also asks the service whether the Shop is open. That request carries no purchase information.</li>
+</ul>
+<p>Our code does not log receipts or purchase tokens. Like any web service, Google Cloud may keep standard technical request logs, such as the time and IP address of a request, for up to 30 days.</p>
+<p>Google Play keeps a record of your purchases in your Google account so you can install the App and restore purchases on your devices. Google Play also gives us sales and earnings reports for accounting and tax purposes. These include details such as the order number, date, product, price, and the country or region of the purchase. We use them only for accounting, tax and answering your support requests.</p>
+<p>When a new version is available, the App can ask Google Play on your device to download and install it (Google Play&#8217;s in-app updates). Google Play handles this as it does any update.</p>
+<p>Refunds are handled by Google Play. See <a href="https://support.google.com/googleplay/answer/2479637">Google Play&#8217;s refund policies</a>. A refunded pack is removed the next time the App checks your purchases.</p>
 
 <h2>3. The game engine (Unity)</h2>
 <p>Fold &amp; Pop is built with the Unity game engine, made by Unity Technologies. When an internet connection is available, the Unity engine may send Unity basic technical information to help Unity understand the devices its engine runs on and improve it. This may include details such as the device model, operating system version, graphics hardware, screen resolution and app version, a pseudonymous identifier for your device or installation, and your IP address, as with any internet connection. It does not include your name, email address, contacts or game progress. We do not receive this information.</p>
@@ -45,7 +56,7 @@
 <p>The App uses three Google Firebase services. They work only when you are online, and the game plays the same without them.</p>
 <ul>
   <li><strong>Firebase Remote Config</strong> downloads a few settings we can change without releasing a new version: whether an update is available or required, the time of the daily reminder, and the address of this policy. To do this, Firebase uses a Firebase installation ID, a random identifier created for this installation of the App, and receives basic device details such as the app version, operating system version, language and time zone. Remote Config does not receive your progress.</li>
-  <li><strong>Google Analytics for Firebase</strong> receives anonymous statistics about how the game is played: for example, which levels are started and cleared, how many folds, undos and hints were used, which screens are opened, which settings are changed and whether an update notice was shown. These events come with the app instance ID (a random identifier for this installation), the device model, operating system, language, app version and an approximate country or region derived from your IP address. We use the statistics to see which puzzles are too hard or too easy and to improve the game.</li>
+  <li><strong>Google Analytics for Firebase</strong> receives anonymous statistics about how the game is played: for example, which levels are started and cleared, how many folds, undos and hints were used, which screens are opened, which settings are changed and whether an update notice was shown, which bonus sheets are cleared, which Shop packs are viewed, which pop sound is previewed, when a checkout starts and which packs a verified purchase added. They do not include receipts, order numbers or payment details. These events come with the app instance ID (a random identifier for this installation), the device model, operating system, language, app version and an approximate country or region derived from your IP address. We use the statistics to see which puzzles are too hard or too easy and to improve the game.</li>
   <li><strong>Firebase Crashlytics</strong> receives a report when the App crashes or hits an error. A report contains technical details such as the stack trace, the last few game events before the problem, the device model, operating system, app version, free memory and storage, and a Crashlytics installation identifier. We use crash reports only to fix problems.</li>
 </ul>
 <p>The App does not use your device's advertising ID. Analytics is set never to collect it, its advertising permission is removed from the App, and data is never used for ad personalization.</p>
@@ -68,12 +79,13 @@
   <li>We do not ask you to create an account, and we do not collect your name, email address, phone number or contact list.</li>
   <li>We do not access your location, camera, microphone, photos or files.</li>
   <li>The App has no chat, sharing or other way to contact other players.</li>
-  <li>The Android permissions the App requests are internet access and network state (to reach Google Play, Firebase and Play Games when you are online), keeping the device awake briefly (so statistics can finish sending), Google Play's install referrer (so Analytics can tell the App was installed from Google Play), posting notifications and starting after a restart (both for the daily reminder), and one permission that only the App itself uses internally.</li>
+  <li>The Android permissions the App requests are internet access and network state (to reach Google Play, Firebase, Play Games and our purchase verification service when you are online), keeping the device awake briefly (so statistics can finish sending), Google Play's install referrer (so Analytics can tell the App was installed from Google Play), Google Play's billing permission (for in-app purchases, from version 1.2.0), posting notifications and starting after a restart (both for the daily reminder), and one permission that only the App itself uses internally.</li>
 </ul>
 
 <h2>8. Why we use this information</h2>
 <ul>
   <li>Your progress and settings on your device (section 1), and your cloud save (section 5): to provide the game you chose to play.</li>
+  <li>Purchase verification (section 2): to provide the packs you bought, restore them and remove them after a refund, and to prevent fraud.</li>
   <li>Sales reports from Google Play (section 2): to meet our accounting and tax obligations and to help you with your purchase.</li>
   <li>Remote Config (section 4): to tell you about updates and keep the App working, as part of providing the game.</li>
   <li>Statistics and crash reports (section 4): our legitimate interest in fixing problems and improving the puzzles. You can object at any time by turning off Share stats.</li>
@@ -83,7 +95,7 @@
 <h2>9. Who we share information with</h2>
 <p>We do not sell your personal information or use it for advertising. Information is processed by the services below, each under its own terms and privacy policy:</p>
 <ul>
-  <li><strong>Google</strong>: Google Play (downloading, buying and updating the App, payment, refunds, sales reports and Android Auto Backup), Firebase Remote Config, Google Analytics for Firebase and Firebase Crashlytics (section 4), and Google Play Games (section 5).</li>
+  <li><strong>Google</strong>: Google Play (downloading, buying and updating the App, in-app purchases, payment, refunds, sales reports and Android Auto Backup), Google Cloud (Cloud Functions and Firestore, which run our purchase verification service, section 2), Firebase Remote Config, Google Analytics for Firebase and Firebase Crashlytics (section 4), and Google Play Games (section 5).</li>
   <li><strong>Unity Technologies</strong>: technical information sent by the game engine (section 3).</li>
 </ul>
 <p>Google and Unity may process this information in the United States and other countries where they operate, with safeguards for these transfers as described in their privacy policies. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>, <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>.</p>
@@ -96,23 +108,25 @@
   <li>Analytics: event data linked to the app instance ID is kept for the period set in our Firebase project, at most 14 months, then deleted. Reports that do not identify an installation may be kept longer.</li>
   <li>Crash reports: kept by Crashlytics for 90 days.</li>
   <li>Purchase record: kept in your Google account by Google Play.</li>
+  <li>Purchase verification records: kept while they are needed to restore purchases and handle refunds. They contain no name, email address or account details, so we cannot look them up by your identity. The copy on your device expires after 72 hours.</li>
+  <li>Request logs of the verification service: kept by Google Cloud for up to 30 days.</li>
   <li>Sales reports: kept by us only as long as accounting and tax law require.</li>
   <li>Technical information sent by the game engine: kept by Unity according to its privacy policy.</li>
 </ul>
 <p>To ask us to delete the statistics and crash reports linked to your installation, email us with your request. Because they carry no name or contact details, we will explain how to find your installation's identifier.</p>
 
 <h2>11. Children's privacy</h2>
-<p>Fold &amp; Pop is a calm puzzle game that anyone can play. It has no ads, chat or in-app purchases, and we do not knowingly collect personal information from children. The statistics and crash reports in section 4 do not include a name or contact details, and they can be turned off in Settings. Purchases are made through Google Play, which offers parental controls and purchase approvals. If you believe a child has provided personal information through the App, please contact us and we will help resolve it.</p>
+<p>Fold &amp; Pop is a calm puzzle game that anyone can play. It has no ads or chat, and we do not knowingly collect personal information from children. The statistics and crash reports in section 4 do not include a name or contact details, and they can be turned off in Settings. Optional in-app purchases are made only through Google Play, which offers parental controls and purchase approvals. If you believe a child has provided personal information through the App, please contact us and we will help resolve it.</p>
 
 <h2>12. Your rights</h2>
 <p>Depending on where you live (for example in the European Economic Area, the United Kingdom, or California), you may have rights to access, correct, delete or restrict the use of your personal data, to object to its use, and to withdraw consent. You can also complain to your local data protection authority.</p>
 <p>For your purchase, backups, cloud save and Play Games profile, use your Google account settings or the contact details in Google's privacy policy. For technical information sent by the game engine, use the contact details in Unity's privacy policy. For anything else, email us at <a href="mailto:focusfluxstudio@gmail.com">focusfluxstudio@gmail.com</a>. We will answer within one month.</p>
 
 <h2>13. Security</h2>
-<p>Your progress and settings are kept in the App's private storage on your device, which other apps cannot read, and are protected by your device's security. Connections to Google Play, Firebase and Play Games are encrypted. No method of storage or transmission is completely secure.</p>
+<p>Your progress and settings are kept in the App's private storage on your device, which other apps cannot read, and are protected by your device's security. Connections to Google Play, Firebase, Play Games and our purchase verification service are encrypted. The verification service accepts only receipts signed by Google Play, and the purchase cache on your device is protected by a key in Android&#8217;s secure key storage. No method of storage or transmission is completely secure.</p>
 
 <h2>14. Changes to this policy</h2>
-<p>We may update this policy, for example if we add a new feature or service. The latest version is always available at this page, with the "Last updated" date at the top. Significant changes will also be noted in the App's store listing. Versions of the App before 1.1.0 contain none of the services in sections 4 to 6.</p>
+<p>We may update this policy, for example if we add a new feature or service. The latest version is always available at this page, with the "Last updated" date at the top. Significant changes will also be noted in the App's store listing. Versions of the App before 1.1.0 contain none of the services in sections 4 to 6, and versions before 1.2.0 have no in-app purchases.</p>
 
 <h2>15. Contact</h2>
 <p>Questions about this policy: <a href="mailto:focusfluxstudio@gmail.com">focusfluxstudio@gmail.com</a></p>

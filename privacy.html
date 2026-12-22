@@ -17,11 +17,11 @@
 <body>
 
 <h1>Fold &amp; Pop Privacy Policy</h1>
-<p class="meta">Last updated: 22 December 2026. This version covers Fold &amp; Pop 1.1.0 and later on Android, and 1.3.0 and later on iPhone. Coins, coin packs and optional rewarded ads start with version 1.3.0.</p>
+<p class="meta">Last updated: 23 December 2026. This version covers Fold &amp; Pop 1.1.0 and later on Android, and 1.3.0 and later on iPhone. Coins, coin packs, optional rewarded ads, challenges and the leaderboard start with version 1.3.0.</p>
 
 <p>This policy explains what information the Fold &amp; Pop mobile game (the "App", <code>com.foldandfizz</code> on Android and iPhone) collects, how it is used, and who it is shared with. It is provided by Focus Flux Studio ("we", "us"). You can reach us at <a href="mailto:focusfluxstudio@gmail.com">focusfluxstudio@gmail.com</a>.</p>
 
-<p>In short: Fold &amp; Pop has no forced ads and no account system, and the main campaign plays offline. You earn coins by clearing levels and spend them on hints, puzzle sheets and sounds. You can also buy coin packs through Google Play or the App Store. When you do, the App sends the store&#8217;s signed proof of purchase to our verification service, which keeps a minimal record so each purchase is credited once (section 2). Rewarded video ads from Google AdMob play only when you choose to watch one, but AdMob may load an ad in advance so it is ready (section 5). We never ask for your name, email address or phone number. When you are online, the App uses Google Firebase for update notices, gameplay statistics and crash reports, and you can turn the statistics and reports off in Settings (section 4). Your progress and coins can also be saved to your own Google Play Games or iCloud account (section 6).</p>
+<p>In short: Fold &amp; Pop has no forced ads and no account system, and the main campaign plays offline. You earn coins by clearing levels and spend them on hints, puzzle sheets and sounds. You can also buy coin packs through Google Play or the App Store. When you do, the App sends the store&#8217;s signed proof of purchase to our verification service, which keeps a minimal record so each purchase is credited once (section 2). Rewarded video ads from Google AdMob play only when you choose to watch one, but AdMob may load an ad in advance so it is ready (section 5). We never ask for your name, email address or phone number. When you are online, the App uses Google Firebase for update notices, gameplay statistics and crash reports, and you can turn the statistics and reports off in Settings (section 4). If you choose a player name for challenges, that name and your challenge scores are shown to other players on a public leaderboard and stay there (section 8). Your progress and coins can also be saved to your own Google Play Games or iCloud account (section 6).</p>
 
 <h2>1. Information stored on your device</h2>
 <p>The App stores the following on your device so the game can remember where you are:</p>
@@ -30,6 +30,7 @@
   <li>Your settings: sound, music, vibration, reduced motion, the daily reminder, Share stats your pop sound and your look and theme choices.</li>
   <li>Your Collection: which bonus sheets you have cleared, and the days you have played, which the App uses to decide when to show the launch offer once.</li>
   <li>Your wallet: the coins you have earned, bought and spent, your hints, and the packs you unlocked with coins.</li>
+  <li>Your challenges: your results, your player name if you chose one, and the random code that proves the name is yours (section 8).</li>
   <li>A random installation ID that the App creates. It is used only to protect your purchases (section 2). It is not linked to your name, your device or your advertising ID.</li>
   <li>A short list of the purchases already credited, so none is credited twice.</li>
   <li>On Android, if you bought a pack with money before version 1.3.0: which packs you own, with the time of the check. This lets those packs keep working offline for up to 72 hours. It is protected by a key held in Android&#8217;s secure key storage and contains no receipt or purchase token.</li>
@@ -60,7 +61,7 @@
 <h2>4. Firebase: update notices, statistics and crash reports</h2>
 <p>The App uses three Google Firebase services. They work only when you are online, and the game plays the same without them.</p>
 <ul>
-  <li><strong>Firebase Remote Config</strong> downloads a few settings we can change without releasing a new version: whether an update is available or required, the time of the daily reminder, the ad unit used for rewarded ads, and the address of this policy. To do this, Firebase uses a Firebase installation ID, a random identifier created for this installation of the App, and receives basic device details such as the app version, operating system version, language and time zone. Remote Config does not receive your progress.</li>
+  <li><strong>Firebase Remote Config</strong> downloads a few settings we can change without releasing a new version: the weekly and monthly challenges, whether an update is available or required, the time of the daily reminder, the ad unit used for rewarded ads, and the address of this policy. To do this, Firebase uses a Firebase installation ID, a random identifier created for this installation of the App, and receives basic device details such as the app version, operating system version, language and time zone. Remote Config does not receive your progress.</li>
   <li><strong>Google Analytics for Firebase</strong> receives statistics about how the game is played: for example, which levels are started and cleared, how many folds, undos and hints were used, which screens are opened, which settings are changed and whether an update notice was shown, which bonus sheets are cleared, which Shop packs are viewed, which pop sound is previewed, how many coins are earned, spent or added, when a checkout starts, and when a rewarded ad is offered, started or finished. They do not include receipts, order numbers or payment details. These events come with the app instance ID (a random identifier for this installation), the device model, operating system, language, app version and an approximate country or region derived from your IP address. We use the statistics to see which puzzles are too hard or too easy and to improve the game.</li>
   <li><strong>Firebase Crashlytics</strong> receives a report when the App crashes or hits an error. A report contains technical details such as the stack trace, the last few game events before the problem, the device model, operating system, app version, free memory and storage, and a Crashlytics installation identifier. We use crash reports only to fix problems.</li>
 </ul>
@@ -84,36 +85,49 @@
 <h2>7. Reminders</h2>
 <p>The daily reminder is an Android feature. The iPhone version does not send reminders. It is a notification that the App schedules on your phone, for the evenings after you last played. It is created entirely on your device, and nothing is sent to us or to a server to schedule it. On Android 13 and later, the App asks for permission to send notifications after you clear the first level. You can turn the reminder off in the App's Settings or in Android's notification settings.</p>
 
-<h2>8. Information we do not collect</h2>
+<h2>8. Challenges and the leaderboard (optional)</h2>
+<p>From version 1.3.0, the App has weekly and monthly challenges. You can play them without a player name. In that case your results stay on your device and nothing about them is sent to us.</p>
+<p>To appear on the leaderboard, you choose a player name in the App. You pick a word and one of the game&#8217;s sticker friends, and the App adds a number, for example &#8220;Cozy Bunny 214&#8221;. You cannot type your own text, so the name does not contain your real name or contact details.</p>
+<p>From then on, the App sends our score service, which runs on Google Cloud:</p>
+<ul>
+  <li>your player name;</li>
+  <li>a random code that the App creates on your device, which proves that the name is yours. It is not linked to your Google or Apple account, your device or your advertising ID. The service stores only a one-way hash (SHA-256) of it;</li>
+  <li>for each challenge sheet you clear: the folds you made, how many hints you used and how long it took.</li>
+</ul>
+<p>The service works out your points and stores your name, points, folds, hints, times, rank prizes and monthly badge. <strong>Other players can see</strong> your player name with its sticker, your rank, points, total time and badge.</p>
+<p><strong>A player name is permanent.</strong> It cannot be changed or reused, and the App has no button to remove it. Your name and scores stay on the leaderboard after you reset your progress or uninstall the App. If you do not want this, do not choose a player name. Section 14 explains the rights you may have under the law where you live.</p>
+
+<h2>9. Information we do not collect</h2>
 <ul>
   <li>There are no forced interstitial or banner ads. Rewarded ads play only when you choose to watch one (section 5).</li>
-  <li>We do not ask you to create an account, and we do not collect your name, email address, phone number or contact list.</li>
+  <li>We do not ask you to create an account with an email address or password, and we do not collect your name, email address, phone number or contact list.</li>
   <li>We do not ask for your precise location, and we do not access your camera, microphone, photos or files.</li>
-  <li>The App has no chat, sharing or other way to contact other players.</li>
-  <li>The Android permissions the App requests are internet access and network state (to reach Google Play, Firebase, Play Games and our purchase verification service when you are online), keeping the device awake briefly (so statistics can finish sending), Google Play's install referrer (so Analytics can tell the App was installed from Google Play), Google Play's billing permission (for in-app purchases), access to the advertising ID (for optional ads), posting notifications and starting after a restart (both for the daily reminder), and one permission that only the App itself uses internally.</li>
+  <li>The App has no chat, sharing or other way to contact other players. The leaderboard shows only the names and scores described in section 8.</li>
+  <li>The Android permissions the App requests are internet access and network state (to reach Google Play, Firebase, Play Games, our purchase verification service and our score service when you are online), keeping the device awake briefly (so statistics can finish sending), Google Play's install referrer (so Analytics can tell the App was installed from Google Play), Google Play's billing permission (for in-app purchases), access to the advertising ID (for optional ads), posting notifications and starting after a restart (both for the daily reminder), and one permission that only the App itself uses internally.</li>
 </ul>
 
-<h2>9. Why we use this information</h2>
+<h2>10. Why we use this information</h2>
 <ul>
   <li>Your progress and settings on your device (section 1), and your cloud save (section 6): to provide the game you chose to play.</li>
   <li>Purchase verification (section 2): to add the coins you bought, restore earlier pack purchases, and prevent fraud.</li>
   <li>Sales reports from Google Play and Apple (section 2): to meet our accounting and tax obligations and to help you with your purchase.</li>
   <li>Remote Config (section 4): to tell you about updates and keep the App working, as part of providing the game.</li>
+  <li>Player names and challenge scores (section 8): to run the challenges and the leaderboard you chose to join, to give out prizes, and to keep scores fair.</li>
   <li>Statistics and crash reports (section 4): our legitimate interest in fixing problems and improving the puzzles. You can object at any time by turning off Share stats.</li>
   <li>Optional rewarded ads (section 5): to offer free hints and earn income from the game. Where the law requires consent, we rely on yours, and you can withdraw it.</li>
   <li>Technical information sent by the game engine (section 3): Unity Technologies uses it for its own purposes, as described in its privacy policy.</li>
 </ul>
 
-<h2>10. Who we share information with</h2>
-<p>We do not sell your information for money. Optional ads do share some device information with Google, as section 5 explains, and some laws call this &#8220;sharing&#8221; or &#8220;selling&#8221; for advertising. Our own purchase records and your cloud save are never used for advertising. Information is processed by the services below, each under its own terms and privacy policy:</p>
+<h2>11. Who we share information with</h2>
+<p>We do not sell your information for money. Optional ads do share some device information with Google, as section 5 explains, and some laws call this &#8220;sharing&#8221; or &#8220;selling&#8221; for advertising. Our own purchase records, your leaderboard entries and your cloud save are never used for advertising. Information is processed by the services below, each under its own terms and privacy policy:</p>
 <ul>
-  <li><strong>Google</strong>: Google Play (downloading, buying and updating the App, in-app purchases, payment, refunds, sales reports and Android Auto Backup), Google Cloud (Cloud Functions and Firestore, which run our purchase verification service, section 2), Firebase Remote Config, Google Analytics for Firebase and Firebase Crashlytics (section 4), Google AdMob and the advertising partners it works with (section 5), and Google Play Games (section 6).</li>
+  <li><strong>Google</strong>: Google Play (downloading, buying and updating the App, in-app purchases, payment, refunds, sales reports and Android Auto Backup), Google Cloud (Cloud Functions and Firestore, which run our purchase verification service, section 2, and our score service, section 8), Firebase Remote Config, Google Analytics for Firebase and Firebase Crashlytics (section 4), Google AdMob and the advertising partners it works with (section 5), and Google Play Games (section 6).</li>
   <li><strong>Apple</strong>: the App Store (downloading and updating the App, in-app purchases, payment, refunds and sales reports) and iCloud (cloud save and backups), on iPhone.</li>
   <li><strong>Unity Technologies</strong>: technical information sent by the game engine (section 3).</li>
 </ul>
 <p>Google, Apple and Unity may process this information in the United States and other countries where they operate, with safeguards for these transfers as described in their privacy policies. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>, <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>, <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a> and <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity's privacy policy</a>.</p>
 
-<h2>11. Data retention and deletion</h2>
+<h2>12. Data retention and deletion</h2>
 <ul>
   <li>Local data: kept until you clear the App's storage or uninstall the App. Reset progress clears your levels, stickers and bests, and keeps your coins, hints and packs.</li>
   <li>Device backups: kept in your Google or Apple account according to your backup settings. For Google, you can manage them in your device settings or at <a href="https://myaccount.google.com/data-and-privacy">myaccount.google.com/data-and-privacy</a>.</li>
@@ -123,26 +137,27 @@
   <li>Crash reports: kept by Crashlytics for 90 days.</li>
   <li>Purchase record: kept in your account by Google Play or Apple.</li>
   <li>Purchase verification records: kept while they are needed to prevent double credit, restore earlier purchases and handle refunds. They contain no name, email address or account details, so we cannot look them up by your identity. The Android copy of earlier pack purchases expires after 72 hours.</li>
-  <li>Request logs of the verification service: kept by Google Cloud for up to 30 days.</li>
+  <li>Leaderboard entries: your player name and challenge scores are kept for as long as we run the leaderboard, also after you uninstall the App. The App has no option to delete them.</li>
+  <li>Request logs of the verification service and the score service: kept by Google Cloud for up to 30 days.</li>
   <li>Sales reports: kept by us only as long as accounting and tax law require.</li>
   <li>Technical information sent by the game engine: kept by Unity according to its privacy policy.</li>
 </ul>
 <p>To ask us to delete the statistics and crash reports linked to your installation, email us with your request. Because they carry no name or contact details, we will explain how to find your installation's identifier.</p>
 
-<h2>12. Children's privacy</h2>
-<p>Fold &amp; Pop is a calm puzzle game with zero forced pop-up ads and no chat. We do not knowingly collect personal information from children. Rewarded ads are optional and are described in section 5. The statistics and crash reports in section 4 do not include a name or contact details, and they can be turned off in Settings. Optional in-app purchases are made only through Google Play or the App Store, which offer parental controls and purchase approvals. If you believe a child has provided personal information through the App, please contact us and we will help resolve it.</p>
+<h2>13. Children's privacy</h2>
+<p>Fold &amp; Pop is a calm puzzle game with zero forced pop-up ads and no chat. Player names on the leaderboard are built only from words and stickers we chose (section 8). We do not knowingly collect personal information from children. Rewarded ads are optional and are described in section 5. The statistics and crash reports in section 4 do not include a name or contact details, and they can be turned off in Settings. Optional in-app purchases are made only through Google Play or the App Store, which offer parental controls and purchase approvals. If you believe a child has provided personal information through the App, please contact us and we will help resolve it.</p>
 
-<h2>13. Your rights</h2>
+<h2>14. Your rights</h2>
 <p>Depending on where you live (for example in the European Economic Area, the United Kingdom, or California), you may have rights to access, correct, delete or restrict the use of your personal data, to object to its use, and to withdraw consent. You can also complain to your local data protection authority.</p>
-<p>For your purchases, backups and cloud save, use your Google or Apple account settings, or the contact details in their privacy policies. For technical information sent by the game engine, use the contact details in Unity's privacy policy. For anything else, email us at <a href="mailto:focusfluxstudio@gmail.com">focusfluxstudio@gmail.com</a>. We will answer within one month.</p>
+<p>For your purchases, backups and cloud save, use your Google or Apple account settings, or the contact details in their privacy policies. For technical information sent by the game engine, use the contact details in Unity's privacy policy. For your leaderboard entry, tell us your full player name, including the number. For anything else, email us at <a href="mailto:focusfluxstudio@gmail.com">focusfluxstudio@gmail.com</a>. We will answer within one month.</p>
 
-<h2>14. Security</h2>
-<p>Your progress and settings are kept in the App's private storage on your device, which other apps cannot read, and are protected by your device's security. Connections to the stores, Firebase, cloud save, AdMob and our purchase verification service are encrypted. The verification service accepts only purchases signed by Google Play or Apple. On Android, the cache of earlier pack purchases is protected by a key in Android&#8217;s secure key storage. No method of storage or transmission is completely secure.</p>
+<h2>15. Security</h2>
+<p>Your progress and settings are kept in the App's private storage on your device, which other apps cannot read, and are protected by your device's security. Connections to the stores, Firebase, cloud save, AdMob, our purchase verification service and our score service are encrypted. The verification service accepts only purchases signed by Google Play or Apple. On Android, the cache of earlier pack purchases is protected by a key in Android&#8217;s secure key storage. No method of storage or transmission is completely secure.</p>
 
-<h2>15. Changes to this policy</h2>
-<p>We may update this policy, for example if we add a new feature or service. The latest version is always available at this page, with the "Last updated" date at the top. Significant changes will also be noted in the App's store listing. On Android, versions before 1.1.0 contain none of the services in sections 4 to 7, versions before 1.2.0 have no in-app purchases, and versions before 1.3.0 have no coins or ads.</p>
+<h2>16. Changes to this policy</h2>
+<p>We may update this policy, for example if we add a new feature or service. The latest version is always available at this page, with the "Last updated" date at the top. Significant changes will also be noted in the App's store listing. On Android, versions before 1.1.0 contain none of the services in sections 4 to 7, versions before 1.2.0 have no in-app purchases, and versions before 1.3.0 have no coins, ads, challenges or leaderboard.</p>
 
-<h2>16. Contact</h2>
+<h2>17. Contact</h2>
 <p>Questions about this policy: <a href="mailto:focusfluxstudio@gmail.com">focusfluxstudio@gmail.com</a></p>
 
 </body>
